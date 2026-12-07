@@ -5,6 +5,7 @@
 [![PyPI](https://img.shields.io/pypi/v/temsor-stitch-mcp)](https://pypi.org/project/temsor-stitch-mcp/)
 [![ci](https://github.com/temsor-admin/stitch-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/temsor-admin/stitch-mcp/actions/workflows/ci.yml)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.temsor--admin%2Fstitch-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.temsor-admin/stitch)
+[![Glama score](https://glama.ai/mcp/servers/temsor-admin/stitch-mcp/badges/score.svg)](https://glama.ai/mcp/servers/temsor-admin/stitch-mcp)
 
 Let your AI agent turn a logo into a ready-to-stitch machine embroidery file. This server wraps the
 [Temsor Stitch](https://stitchmylogo.com) API: upload a PNG/JPG/SVG/PDF, get DST, PES, JEF, EXP and VP3 files
