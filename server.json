@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.temsor-admin/stitch",
+  "description": "Turn a logo into machine embroidery files (DST, PES, JEF, EXP, VP3) with a quality check.",
+  "repository": {
+    "url": "https://github.com/temsor-admin/stitch-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "temsor-stitch-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "STITCH_API_KEY",
+          "description": "API key from https://stitchmylogo.com/account",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "websiteUrl": "https://stitchmylogo.com"
+}

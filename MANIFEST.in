@@ -1,0 +1,3 @@
+# sdist = the MCP client only.
+prune test
+exclude README.md

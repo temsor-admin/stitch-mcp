@@ -1,0 +1,36 @@
+# temsor-stitch-mcp: an MIT MCP client for the hosted StitchMyLogo API (https://stitchmylogo.com/api).
+# The embroidery engine is hosted; this package only talks to its HTTP API.
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "temsor-stitch-mcp"
+dynamic = ["version"]
+description = "MCP server for Temsor Stitch: turn a logo into machine embroidery files (DST, PES, JEF, EXP, VP3)"
+readme = "stitch_mcp/README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27", "mcp>=1.30,<2"]
+keywords = ["mcp", "embroidery", "digitizing", "dst", "pes", "model-context-protocol"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+    "Intended Audience :: Developers",
+]
+
+[project.urls]
+Homepage = "https://stitchmylogo.com"
+Documentation = "https://stitchmylogo.com/api"
+Repository = "https://github.com/temsor-admin/stitch-mcp"
+Issues = "https://github.com/temsor-admin/stitch-mcp/issues"
+
+[project.scripts]
+temsor-stitch-mcp = "stitch_mcp.__main__:main"
+
+[tool.setuptools]
+packages = ["stitch_mcp"]
+
+[tool.setuptools.dynamic]
+version = { attr = "stitch_mcp.__version__" }
